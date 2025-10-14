@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">mood_ia</string>
+    <string name="analyser_l_humeur">Enregistrer</string>
+    <string name="cris_ton_journal_ici">Écris ton journal ici...</string>
+    <string name="motion_d_tect_e">Émotion détectée :</string>
+    <string name="enregistrer">ENREGISTRER</string>
+    <string name="liste_des_journaux_group_s_par_jour">Liste des journaux groupés par jour</string>
+    <string name="historique_des_journaux">🗓️ Historique des Journaux</string>
+    <string name="journal">Journal</string>
+    <string name="historique">Historique</string>
+</resources>
